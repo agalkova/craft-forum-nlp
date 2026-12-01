@@ -36,7 +36,7 @@ pyparsing==3.3.2
 pytest==9.1.1
 python-dateutil==2.9.0.post0
 pytz==2026.3.post1
-regex==2026.9.10
+regex==2026.11.25
 rich==15.0.0
 safetensors==0.8.0
 scikit-learn==1.9.1
