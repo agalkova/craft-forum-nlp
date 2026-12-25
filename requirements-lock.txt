@@ -48,7 +48,7 @@ setuptools==84.1.0
 shellingham==1.5.4
 six==1.17.0
 sympy==1.14.0
-threadpoolctl==3.6.0
+threadpoolctl==3.8.0
 tokenizers==0.23.3
 tomlkit==0.15.3
 torch==2.14.0
